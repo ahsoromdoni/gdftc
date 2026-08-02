@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy Girlfriend Day ♡</title>
+  <meta name="description" content="Sebuah surat kecil yang telat sehari.">
+  <meta name="theme-color" content="#ffd0e2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Quicksand:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+
+  <main>
+    <section class="scene" id="scene-hero">
+      <p class="kicker" id="kicker"></p>
+      <h1 id="judul"></h1>
+      <p class="nama" id="nama"></p>
+      <button class="btn" id="btn-mulai"></button>
+    </section>
+
+    <section class="scene" id="scene-surat" hidden>
+      <div class="envelope-wrap" id="envelope-wrap">
+        <button class="envelope" id="envelope" aria-label="Buka amplop surat">
+          <span class="envelope__body"></span>
+          <span class="envelope__paper"></span>
+          <span class="envelope__pocket"></span>
+          <span class="envelope__flap"></span>
+          <span class="envelope__seal">♡</span>
+        </button>
+        <p class="hint" id="hint"></p>
+      </div>
+
+      <article class="letter" id="letter" hidden>
+        <div id="letter-body"></div>
+        <p class="letter__sign" id="letter-sign"></p>
+        <button class="btn btn--ghost" id="btn-lanjut"></button>
+      </article>
+    </section>
+
+    <section class="scene" id="scene-tanya" hidden>
+      <h2 id="pertanyaan"></h2>
+      <div class="choices" id="choices">
+        <button class="btn" id="btn-iya"></button>
+        <button class="btn btn--no" id="btn-nggak"></button>
+      </div>
+      <div class="final" id="final" hidden></div>
+    </section>
+  </main>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
