@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4a0d22">
+<title>2 Januari, harinya Tiara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Great+Vibes&family=Karla:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="kelopak" id="kelopak" aria-hidden="true"></div>
+<main>
+  <div class="kalender">
+    <div class="jilid" aria-hidden="true"><i></i><i></i></div>
+    <div class="tumpukan" id="tumpukan">
+
+      <section class="lembar merah" aria-label="1 Januari 2027">
+        <p class="bulan">Januari 2027</p>
+        <p class="angka">1</p>
+        <p class="hari">Jumat</p>
+        <p class="catatan">Tahun baru. Tapi yang aku tunggu lembar setelah ini.</p>
+      </section>
+
+      <section class="lembar" aria-label="2 Januari 2027">
+        <p class="bulan">Januari 2027</p>
+        <div class="dilingkari">
+          <p class="angka">2</p>
+          <svg class="lingkar" viewBox="0 0 200 180" aria-hidden="true"><path pathLength="1" d="M101 48C88 8 22 4 14 58c-7 48 48 84 88 114 38-32 92-68 84-116C177 6 116 6 98 52"/></svg>
+        </div>
+        <p class="hari">Sabtu</p>
+        <h1 class="catatan besar">Happy birthday,<br><span>Tiara Camilla</span></h1>
+      </section>
+
+      <section class="lembar" aria-label="2 Januari 1997">
+        <p class="bulan">Januari 1997</p>
+        <p class="angka">2</p>
+        <p class="hari">Kamis</p>
+        <p class="catatan">Hari kamu lahir. Sampai ulang tahunmu yang <span class="utuh">ke-30</span>, dunia udah kebagian kamu selama <strong>10.957 hari</strong>.</p>
+      </section>
+
+      <section class="lembar panggilan mawar">
+        <p class="bulan">Kalau lagi manggil pelan</p>
+        <svg class="hati" viewBox="0 0 200 180" aria-hidden="true"><path d="M100 172C60 142 8 106 8 58 8 4 78-6 100 42 122-6 192 4 192 58c0 48-52 84-92 114Z"/></svg>
+        <h2 class="kata">Sayanng</h2>
+        <p class="catatan">Huruf n-nya dobel, soalnya satu aja nggak cukup.</p>
+      </section>
+
+      <section class="lembar panggilan merona">
+        <p class="bulan">Kalau lagi pengen diperhatiin</p>
+        <svg class="hati" viewBox="0 0 200 180" aria-hidden="true"><path d="M100 172C60 142 8 106 8 58 8 4 78-6 100 42 122-6 192 4 192 58c0 48-52 84-92 114Z"/></svg>
+        <h2 class="kata">Hunnyyyy</h2>
+        <p class="catatan">Makin panjang y-nya, makin kangen orangnya.</p>
+      </section>
+
+      <section class="lembar panggilan wine">
+        <p class="bulan">Kalau lagi sayang-sayangnya</p>
+        <svg class="hati" viewBox="0 0 200 180" aria-hidden="true"><path d="M100 172C60 142 8 106 8 58 8 4 78-6 100 42 122-6 192 4 192 58c0 48-52 84-92 114Z"/></svg>
+        <h2 class="kata">Cintakuuu</h2>
+        <p class="catatan">Yang ini artinya persis seperti bunyinya: cintaku, kamu.</p>
+      </section>
+
+      <section class="lembar" id="lembar-lilin">
+        <p class="bulan">Make a wish</p>
+        <div class="kue" id="kue" aria-hidden="true">
+          <div class="lilin"><span><b class="api"></b>3</span><span><b class="api"></b>0</span></div>
+          <div class="krim"></div>
+          <div class="bolu"></div>
+          <div class="piring"></div>
+        </div>
+        <p class="catatan" id="pesan-lilin" aria-live="polite">Pejamkan mata, pikirin satu hal yang paling kamu mau.</p>
+        <button class="tiup" id="tiup" type="button">Tiup lilinnya</button>
+      </section>
+
+      <section class="lembar surat" id="lembar-surat" tabindex="0">
+        <p class="bulan">Lembar terakhir, buat kamu</p>
+        <div class="isi">
+          <h2>Tiara sayang,</h2>
+          <p>Happy 30th birthday, sayanng. Dari semua tanggal di kalender, yang ini favoritku, karena di tanggal ini kamu lahir.</p>
+          <p>Aku suka ketawa kamu, lirikan kamu, sampai cara kamu mangap pas disuapin. Aku mau lihat itu semua terus, tahun ini dan tahun-tahun setelahnya.</p>
+          <p>Semoga tahun ini baik sama kamu. Semoga badanmu sehat, hatimu tenang, dan hal-hal yang kamu usahain pelan-pelan kejadian.</p>
+          <p>Kalau ada hari yang berat, sobek aja lembarnya. Besoknya masih ada aku.</p>
+          <p class="ttd">I love you,<br><span id="pengirim"></span></p>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <nav aria-label="Lembar kalender">
+    <button id="balik" type="button">Balik</button>
+    <button id="sobek" type="button">Sobek lembar ini</button>
+  </nav>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
