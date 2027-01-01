@@ -29,6 +29,7 @@ const panggilan = [...document.querySelectorAll(".panggilan")];
 FOTO.forEach(({ file, tulisan, fokus }, i) => {
   const lembar = document.createElement("section");
   lembar.className = "lembar foto";
+  lembar.lang = "id";
   const img = document.createElement("img");
   img.src = file;
   img.alt = tulisan;
@@ -66,7 +67,7 @@ function tampilkan() {
   const aktif = lembaran[posisi];
   kelopak.classList.toggle("belakang", aktif === surat || aktif.classList.contains("foto"));
   balik.disabled = posisi === 0;
-  sobek.textContent = posisi === lembaran.length - 1 ? "Ulang dari awal" : "Sobek lembar ini";
+  sobek.textContent = posisi === lembaran.length - 1 ? "Start over" : "Tear this page";
 }
 
 function maju() {
@@ -113,7 +114,7 @@ balik.addEventListener("click", mundur);
 tiup.addEventListener("click", () => {
   kue.classList.add("padam");
   tiup.disabled = true;
-  pesanLilin.textContent = "Semoga dikabulin ya, cintakuuu. Nggak usah bilang apa permohonannya.";
+  pesanLilin.textContent = "I hope it comes true, cintakuuu. Keep it a secret.";
   taburKelopak();
 });
 addEventListener("keydown", (e) => {

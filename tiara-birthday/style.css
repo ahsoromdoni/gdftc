@@ -67,6 +67,10 @@ main {
 @keyframes detak { 0%, 40%, 100% { scale: 1; } 12% { scale: 1.05; } 24% { scale: 1; } 32% { scale: 1.03; } }
 .kata { position: relative; font: 400 23cqi/1.3 var(--tangan); white-space: nowrap; transform: rotate(-6deg); }
 
+.penutup { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+.bunga { width: 92px; flex: none; transform-origin: 50% 100%; animation: ayun 4s ease-in-out infinite alternate; }
+@keyframes ayun { from { transform: rotate(2deg); } to { transform: rotate(9deg); } }
+
 /* kue */
 .kue { width: 72%; display: flex; flex-direction: column; align-items: center; margin-top: auto; }
 .lilin { display: flex; gap: 10px; }
@@ -91,7 +95,7 @@ main {
 .surat .isi { margin: auto 0; padding-top: 16px; }
 .surat h2 { font: 400 2.5rem/1.2 var(--tangan); color: var(--mawar); margin-bottom: 14px; }
 .surat .isi p { font-size: 1.0625rem; line-height: 1.55; margin-bottom: 12px; }
-.surat .ttd { font: 400 1.75rem/1.3 var(--tangan); color: var(--mawar); margin-bottom: 0; }
+.surat .isi .ttd { font: 400 min(9.5cqi, 2.25rem)/1.25 var(--tangan); color: var(--mawar); margin-bottom: 0; }
 .foto { justify-content: flex-end; overflow: hidden; }
 .foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .foto::after { content: ""; position: absolute; inset: 55% 0 0; background: linear-gradient(transparent, rgb(60 5 25 / .9) 75%); }
@@ -128,7 +132,7 @@ nav { position: relative; z-index: 1; flex: none; display: flex; gap: 12px; }
 @media (max-height: 560px) { .lembar { overflow-y: auto; } main { gap: 16px; padding: 10px; } .kalender { width: min(100%, 420px); } }
 @media (prefers-reduced-motion: reduce) {
   .lembar { transition: none; }
-  .api, .aktif .hati, .aktif .lingkar path { animation: none; }
+  .api, .bunga, .aktif .hati, .aktif .lingkar path { animation: none; }
   .kelopak { display: none; }
 }
 .utuh { white-space: nowrap; }
